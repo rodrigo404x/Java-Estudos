@@ -1,2 +1,18 @@
-# Java-Estudos ☕
-Repositório dedicado aos exercícios de Java que estou fazenod para praticar lógica de programação, orientação a objetos e fundamentos da linguagem. Aqui eu registro minha evolução, aplicando alguns conceitos na prática e aprimorando minhas habilidades 
+# ☕ Exercícios em Java  
+
+Um repositório dedicado aos meus estudos de **Java**, contendo exercícios práticos e desafios voltados para a evolução da lógica de programação e dos fundamentos da linguagem.
+
+---
+
+## 📚 Conteúdos
+
+- Exercícios práticos  
+- Desafios de lógica  
+- Fundamentos da linguagem  
+- Conceitos de Programação Orientada a Objetos (POO)
+
+---
+
+## 🎯 Objetivo
+
+Evoluir de forma constante na programação, fortalecer minha base e registrar minha progresso como desenvolvedor ao longo do tempo.
